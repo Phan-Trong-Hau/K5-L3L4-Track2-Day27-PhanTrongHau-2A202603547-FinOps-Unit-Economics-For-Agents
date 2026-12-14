@@ -1,0 +1,3 @@
+layout                 | token/req | hit rate | TTFT req 1 | TTFT median 2-10 | TTFT mean
+prefix ổn định trước   |      4270 |    89.5% |    13971ms |            157ms |    1535ms
+order ID lên đầu       |      4270 |    20.1% |    14022ms |           7496ms |    7714ms
